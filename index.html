@@ -58,7 +58,7 @@ footer{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px}
 </style>
 </head>
 <body>
-<nav><b>FLASH</b><a href="#examples">Examples</a><a href="#speed">Speed</a><a href="#film">Video</a><a href="#ai">For your AI</a><a href="#start">Start</a></nav>
+<nav><b>FLASH</b><a href="#examples">Examples</a><a href="#speed">Speed</a><a href="#film">Video</a><a href="#ai">For your AI</a><a href="#start">Start</a><a href="https://github.com/Zackion-AI/flash">GitHub</a></nav>
 
 <header class="band yellow hero">
 <svg viewBox="0 0 600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -141,9 +141,11 @@ footer{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px}
 <li>Every AI already knows Python. FLASH has to be read first, once in a session.</li>
 </ul></div>
 <div id="start"><h2>Start</h2>
-<p class="lead">Version 0.2 is built from source with Rust and clang. It is not public yet.</p>
-<div class="cmd"><pre>cargo build --release
-target/release/flash run examples/hello.fl</pre></div></div>
+<p class="lead">Version 0.2 is early and is built from source with Rust and clang. <a href="https://github.com/Zackion-AI/flash">See it on GitHub</a>.</p>
+<div class="cmd"><pre>git clone https://github.com/Zackion-AI/flash
+cd flash
+cargo install --path cli
+flash run examples/hello.fl</pre></div></div>
 </div></section>
 <footer class="band dark" style="padding-block:28px"><b>FLASH 0.2</b><span>Apache-2.0 with the LLVM exception</span><span id="date"></span></footer>
 
